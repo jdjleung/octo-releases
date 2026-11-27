@@ -18,7 +18,7 @@ octo updates itself. It checks this repo when it starts and every 6 hours, and d
 
 ## Your data
 
-Everything octo keeps stays on your PC, in `%APPDATA%\octo`. Installing, updating and uninstalling never touch it. octo also keeps a daily copy of each profile for the last 7 days, in `%APPDATA%\octo\backups`.
+Everything octo keeps stays on your PC, in the `octo` folder in your user folder (`%USERPROFILE%\octo`, for example `C:\Users\you\octo`). Installing, updating and uninstalling never touch it. octo also keeps a daily copy of each profile for the last 7 days, in `%USERPROFILE%\octo\backups`. (Before v0.1.3 it was in `%APPDATA%\octo`; octo moves it over by itself.)
 
 Closing the window keeps octo running in the tray, so reminders still reach you. To stop it, right-click the tray icon and choose **Quit octo**.
 
@@ -34,4 +34,5 @@ It keeps working through updates. Agents use whichever profile is open in octo, 
 
 ## Uninstall
 
-Settings > Apps > Installed apps > octo > Uninstall. Your data in `%APPDATA%\octo` stays; delete that folder too if you want it gone.
+Uninstalling first shows octo's goodbye screen: Keep octo cancels, Erase octo goes ahead.
+Settings > Apps > Installed apps > octo > Uninstall. Your data in `%USERPROFILE%\octo` stays; delete that folder too if you want it gone.
